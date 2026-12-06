@@ -100,6 +100,12 @@ Deployment
 ## 💼 Featured Projects
 
 ### 🔹 [AI-Customer-Support-Chatbot (Flask)](https://github.com/hamidraza6/AI-Customer-Support-Chatbot)
+Browser-based chat interface
+Flask /chat endpoint
+Retrieval-Augmented Generation (RAG) with FAISS
+Gemini embeddings: gemini-embedding-001
+Gemini chat model: gemini-3.5-flash-lite
+API key loaded from .env (never commit your real key)
 
 ### 🔹 [Customer Churn Prediction](https://github.com/hamidraza6/Customer-Churn-Prediction)
 End-to-end ML web app that predicts telecom customer churn. Compared 5 models, tuned a Random Forest with GridSearchCV (95.2% accuracy, 0.982 AUC-ROC on a synthetic dataset), and deployed it as a Flask app that returns churn probability and risk level.
