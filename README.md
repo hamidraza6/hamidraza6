@@ -168,7 +168,7 @@ I am continuously improving my skills through:
 
 ## 🤝 Connect With Me
 
-- LinkedIn: https://www.linkedin.com/in/hamid-razadata-scientist
+- LinkedIn: www.linkedin.com/in/hamidraza123
 - Portfolio: https://hamidraza6.github.io/
 - Email: hamidraza71450@gmail.com
 ---
